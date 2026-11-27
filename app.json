@@ -1,7 +1,7 @@
 {
   "id": "grafana-loki",
-  "recipe": "grafana-loki-v1",
-  "version": "3.7.10.1",
+  "recipe": "grafana-loki-v2",
+  "version": "3.7.10.2",
   "publisher": "Lu Yifei",
   "help": "https://github.com/LuYifei-TOS-Apps/tos-grafana-loki#readme",
   "official": "https://github.com/grafana/loki",
@@ -18,21 +18,21 @@
       "auth": "Grafana Labs",
       "descript": "Collect and query application logs on your NAS using LogQL.",
       "important": "Use port 3100 on a trusted network. Configure a log collector and a Grafana data source separately.",
-      "release_note": "Initial TOS release for Grafana Loki 3.7.10."
+      "release_note": "Initialize application data without root privileges."
     },
     "zh-cn": {
       "name": "Grafana Loki",
       "auth": "Grafana Labs",
       "descript": "在 NAS 上集中存储应用日志，并使用 LogQL 查询。",
       "important": "请在可信网络内访问 3100 端口，并另行配置日志采集器和 Grafana 数据源。",
-      "release_note": "首次发布 Grafana Loki 3.7.10 的 TOS 安装包。"
+      "release_note": "以非 root 身份初始化应用数据。"
     },
     "zh-hk": {
       "name": "Grafana Loki",
       "auth": "Grafana Labs",
       "descript": "在 NAS 上集中儲存應用程式日誌，並使用 LogQL 查詢。",
       "important": "請在受信任的網絡內存取連接埠 3100，並另行設定日誌收集器和 Grafana 資料來源。",
-      "release_note": "首次發佈 Grafana Loki 3.7.10 的 TOS 安裝套件。"
+      "release_note": "以非 root 身份初始化應用資料。"
     }
   }
 }
