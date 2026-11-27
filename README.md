@@ -13,3 +13,5 @@ Grafana Loki 集中保存带标签的应用日志，并使用 LogQL 查找所需
 Loki 将日志块和索引写入 TOS 挂载到 `/loki` 的应用目录。停止 Loki 后，在 Docker 管理器中查看并备份宿主源目录，保留权限。请定期检查存储空间，此包未开启自动清理。
 
 [安装包与 SHA-256 校验文件](https://github.com/LuYifei-TOS-Apps/tos-grafana-loki/releases) · [上游项目](https://github.com/grafana/loki)
+
+[隐私政策](PRIVACY.md)
